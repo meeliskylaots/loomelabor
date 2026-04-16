@@ -489,22 +489,46 @@
 
         <div class="module-group" data-module="moodul4">
           <div class="module-row">
-            <button type="button" class="module-button">4. Prototüüp</button>
+            <button type="button" class="module-button" data-view-target="view-moodul4">4. Prototüüp</button>
             <button type="button" class="module-toggle" aria-expanded="false">+</button>
           </div>
+          <div class="subnav">
+            <a href="#prototuup-sissejuhatus">4.1 Sissejuhatus</a>
+            <a href="#prototuup-ideed">4.2 Prototüübi idee</a>
+            <a href="#prototuup-ehitus">4.3 Prototüübi ehitus</a>
+            <a href="#prototuup-test">4.4 Testimine</a>
+            <a href="#prototuup-parendus">4.5 Parendamine</a>
+            <a href="#prototuup-esitlus">4.6 Esitlus</a>
+          </div>
         </div>
+        
 
         <div class="module-group" data-module="moodul5">
           <div class="module-row">
-            <button type="button" class="module-button">5. Projekt ja ressursid</button>
+            <button type="button" class="module-button" data-view-target="view-moodul5">5. Projekt ja ressursid</button>
             <button type="button" class="module-toggle" aria-expanded="false">+</button>
+          </div>
+          <div class="subnav">
+            <a href="#projekt-sissejuhatus">5.1 Sissejuhatus</a>
+            <a href="#projekt-louend">5.2 Projektilõuend</a>
+            <a href="#projekt-eelarve">5.3 Minieelarve</a>
+            <a href="#projekt-tegutsemine">5.4 Tegutsemisplaan</a>
+            <a href="#projekt-jatkusuutlikkus">5.5 Jätkusuutlikkuse rada</a>
+            <a href="#projekt-kokkuvote">5.6 Kokkuvõte</a>
           </div>
         </div>
 
         <div class="module-group" data-module="moodul6">
           <div class="module-row">
-            <button type="button" class="module-button">6. Särts ja peegeldus</button>
+            <button type="button" class="module-button" data-view-target="view-moodul6">6. Särts ja peegeldus</button>
             <button type="button" class="module-toggle" aria-expanded="false">+</button>
+          </div>
+          <div class="subnav">
+            <a href="#sarts-esitlus">6.1 Esitlus (Särts)</a>
+            <a href="#sarts-tagasiside">6.2 Tagasiside</a>
+            <a href="#sarts-refleksioon">6.3 Refleksioon</a>
+            <a href="#sarts-mojurada">6.4 Mõjurada</a>
+            <a href="#sarts-jargmine">6.5 Järgmised sammud</a>
           </div>
         </div>
       </nav>
@@ -604,12 +628,12 @@
 
             <div class="resource-box">
               <h4>Töölehed</h4>
-              <p class="resource-intro">Vali õpetamiseks üks formaat: allalaaditav fail või veebis täidetav versioon.</p>
+              <p class="resource-intro">Süüte mooduli töölehed aitavad mõista iseennast enne probleemide valikut.</p>
               <ul class="resource-list">
                 <li class="resource-item">
                   <div>
-                    <div class="resource-name"><span class="resource-icon">📝</span> Tugevuste kaart</div>
-                    <div class="footer-note">Aitab märgata isiklikke tugevusi, tuua näiteid ja valida ühe arengusuuna.</div>
+                    <div class="resource-name"><span class="resource-icon">⭐</span> Tugevuste kaart</div>
+                    <div class="footer-note">Aitab sõnastada oma tugevused ja tuua nende kohta päris näiteid.</div>
                   </div>
                   <div class="resource-actions">
                     <a href="#" class="btn">Laadi alla</a>
@@ -619,7 +643,7 @@
                 <li class="resource-item">
                   <div>
                     <div class="resource-name"><span class="resource-icon">🧭</span> Väärtuskompass</div>
-                    <div class="footer-note">Peamine tööriist väärtuste sõnastamiseks, valikute mõtestamiseks ja suuna leidmiseks.</div>
+                    <div class="footer-note">Aitab mõtestada, mis on sinu jaoks päriselt oluline ja kuidas see väljendub käitumises.</div>
                   </div>
                   <div class="resource-actions">
                     <a href="#" class="btn">Laadi alla</a>
@@ -628,14 +652,15 @@
                 </li>
                 <li class="resource-item">
                   <div>
-                    <div class="resource-name"><span class="resource-icon">✨</span> Minu MIKS (IKIGAI)</div>
-                    <div class="footer-note">Sünteesib tugevused, väärtused ja isikliku suuna ning aitab sõnastada oma „miks-i”.</div>
+                    <div class="resource-name"><span class="resource-icon">🔥</span> Minu MIKS (IKIGAI)</div>
+                    <div class="footer-note">Seob tugevused, väärtused ja huvid isiklikuks suunaks.</div>
                   </div>
                   <div class="resource-actions">
                     <a href="#" class="btn">Laadi alla</a>
                     <a href="#" class="btn btn-primary">Ava veebis</a>
                   </div>
                 </li>
+              </ul>
               </ul>
             </div>
           </div>
@@ -1313,7 +1338,686 @@
           </ul>
         </article>
       </div>
-    </main>
+
+      <div id="view-moodul4" class="view">
+        <section class="hero">
+          <div class="eyebrow">Moodul 4</div>
+          <h2>PROTOTÜÜP</h2>
+          <p class="lead">Mooduli eesmärk on muuta valitud idee nähtavaks ja testitavaks lahenduseks. Õpilased loovad esimese lihtsustatud prototüübi, katsetavad seda ja koguvad tagasisidet.</p>
+        </section>
+
+        <section>
+          <div class="card">
+            <h2 class="section-title" style="margin-top:0;">Mooduli tunnikava</h2>
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th style="width:110px;">Aeg</th>
+                  <th style="width:110px;">Osa</th>
+                  <th>Agenda / tegevus</th>
+                  <th style="width:220px;">Õpifookus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>20–30 min</td>
+                  <td>4.1</td>
+                  <td><a class="step-link" href="#" data-view-target="view-prototuup-sissejuhatus">Sissejuhatus ja eesmärk</a></td>
+                  <td>Prototüübi mõistmine</td>
+                </tr>
+                <tr>
+                  <td>30–45 min</td>
+                  <td>4.2</td>
+                  <td><a class="step-link" href="#" data-view-target="view-prototuup-ideed">Prototüübi idee täpsustamine</a></td>
+                  <td>Fookus ja lihtsustamine</td>
+                </tr>
+                <tr>
+                  <td>60–90 min</td>
+                  <td>4.3</td>
+                  <td><a class="step-link" href="#" data-view-target="view-prototuup-ehitus">Prototüübi ehitus</a></td>
+                  <td>Katsetamine ja loomine</td>
+                </tr>
+                <tr>
+                  <td>45–60 min</td>
+                  <td>4.4</td>
+                  <td><a class="step-link" href="#" data-view-target="view-prototuup-test">Testimine</a></td>
+                  <td>Tagasiside kogumine</td>
+                </tr>
+                <tr>
+                  <td>30–45 min</td>
+                  <td>4.5</td>
+                  <td><a class="step-link" href="#" data-view-target="view-prototuup-parendus">Parendamine</a></td>
+                  <td>Iteratsioon</td>
+                </tr>
+                <tr>
+                  <td>30 min</td>
+                  <td>4.6</td>
+                  <td><a class="step-link" href="#" data-view-target="view-prototuup-esitlus">Esitlus</a></td>
+                  <td>Selgitamine ja refleksioon</td>
+                </tr>
+                <tr class="schedule-total">
+                  <td>4–5 h</td>
+                  <td>—</td>
+                  <td><strong>Kogumaht</strong></td>
+                  <td>Prototüüpimise moodul</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <div class="card">
+            <h2 class="section-title" style="margin-top:0;">Õpieesmärgid ja materjalid</h2>
+            <ul>
+              <li>Õpilane oskab muuta idee lihtsustatud prototüübiks.</li>
+              <li>Õpilane oskab koguda ja kasutada tagasisidet.</li>
+              <li>Õpilane mõistab iteratsiooni olulisust.</li>
+            </ul>
+            <p><strong>Materjalid:</strong> paber, kartong, markerid, digivahendid (Canva/Figma), prototüübi töölehed.</p>
+
+            <div class="resource-box">
+              <h4>Töölehed</h4>
+              <ul class="resource-list">
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">🧩</span> Prototüübi plaan</div>
+                    <div class="footer-note">Aitab määrata, mida ja kuidas testida.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+
+            
+
+      <!-- MOODUL 4 DETAILVAATED -->
+
+      <div id="view-prototuup-sissejuhatus" class="view">
+        <article class="step" id="prototuup-sissejuhatus">
+          <a class="back-link" href="#" data-view-target="view-moodul4">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>4.1 Sissejuhatus ja eesmärk</h3><div class="time">20–30 min</div></div>
+          <p><strong>Eesmärk:</strong> mõista, mis on prototüüp ja miks seda tehakse.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Kuula ja arutle: mis vahe on ideel ja prototüübil?</li>
+            <li>Too näide päriselust, kus midagi testiti enne lõplikku tegemist.</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Selgita: prototüüp ei ole valmis lahendus, vaid kiire katsetus. Too näiteid (äpp, sündmus, teenus).</p>
+
+          <div class="label">Fookus</div>
+          <ul><li>Kiirus enne täiuslikkust.</li><li>Testimiseks, mitte näitamiseks.</li></ul>
+        </article>
+      </div>
+
+      <div id="view-prototuup-ideed" class="view">
+        <article class="step" id="prototuup-ideed">
+          <a class="back-link" href="#" data-view-target="view-moodul4">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>4.2 Prototüübi idee täpsustamine</h3><div class="time">30–45 min</div></div>
+          <p><strong>Eesmärk:</strong> muuta idee testitavaks ja lihtsaks.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Sõnasta: kellele see on, mis probleemi lahendab, kuidas töötab.</li>
+            <li>Vähenda idee kõige lihtsamaks versiooniks.</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Küsi: mis on minimaalne versioon, mida saab kohe testida?</p>
+
+          <div class="label">Fookus</div>
+          <ul><li>Lihtsus.</li><li>Kasutaja vaade.</li></ul>
+        </article>
+      </div>
+
+      <div id="view-prototuup-ehitus" class="view">
+        <article class="step" id="prototuup-ehitus">
+          <a class="back-link" href="#" data-view-target="view-moodul4">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>4.3 Prototüübi ehitus</h3><div class="time">60–90 min</div></div>
+          <p><strong>Eesmärk:</strong> luua esimene nähtav versioon ideest.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Vali vorm: paber, rollimäng, digitaalne visand.</li>
+            <li>Ehita prototüüp tiimina.</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Julgusta katsetamist, mitte perfektsust.</p>
+
+          <div class="label">Fookus</div>
+          <ul><li>Tee nähtavaks.</li><li>Ära lihvi üle.</li></ul>
+        </article>
+      </div>
+
+      <div id="view-prototuup-test" class="view">
+        <article class="step" id="prototuup-test">
+          <a class="back-link" href="#" data-view-target="view-moodul4">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>4.4 Testimine</h3><div class="time">45–60 min</div></div>
+          <p><strong>Eesmärk:</strong> koguda päris kasutajalt tagasisidet.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Näita prototüüpi teisele tiimile.</li>
+            <li>Küsi: mis töötab, mis on segane?</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Aita sõnastada häid küsimusi, mitte kaitsta ideed.</p>
+
+          <div class="label">Fookus</div>
+          <ul><li>Kuulamine.</li><li>Austus tagasiside vastu.</li></ul>
+        </article>
+      </div>
+
+      <div id="view-prototuup-parendus" class="view">
+        <article class="step" id="prototuup-parendus">
+          <a class="back-link" href="#" data-view-target="view-moodul4">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>4.5 Parendamine</h3><div class="time">30–45 min</div></div>
+          <p><strong>Eesmärk:</strong> muuta ideed saadud tagasiside põhjal.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Vali 1–2 olulist muutust.</li>
+            <li>Täienda prototüüpi.</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Aita eristada olulist tagasisidet ebaolulisest.</p>
+
+          <div class="label">Fookus</div>
+          <ul><li>Iteratsioon.</li><li>Parandamine, mitte nullist alustamine.</li></ul>
+        </article>
+      </div>
+
+      <div id="view-prototuup-esitlus" class="view">
+        <article class="step" id="prototuup-esitlus">
+          <a class="back-link" href="#" data-view-target="view-moodul4">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>4.6 Esitlus</h3><div class="time">30 min</div></div>
+          <p><strong>Eesmärk:</strong> selgitada lahendust ja õppida reflekteerima.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Esitle oma prototüüpi.</li>
+            <li>Selgita: probleem, lahendus, mida õppisid.</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Suuna refleksioonile, mitte ainult esitlusele.</p>
+
+          <div class="label">Fookus</div>
+          <ul><li>Õppimine protsessist.</li><li>Selgus.</li></ul>
+        </article>
+      </div>
+
+    
+
+      <div id="view-moodul5" class="view">
+        <section class="hero">
+          <div class="eyebrow">Moodul 5</div>
+          <h2>PROJEKT JA RESSURSID</h2>
+          <p class="lead">Mooduli eesmärk on aidata õpilastel planeerida oma idee elluviimist, hinnata vajalikke ressursse, jagada vastutused ja mõelda läbi, kuidas projekt võiks päriselt edasi elada. Fookus on praktilisel kavandamisel ja realistlikel sammudel.</p>
+        </section>
+
+        <section>
+          <div class="card">
+            <h2 class="section-title" style="margin-top:0;">Mooduli tunnikava</h2>
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th style="width:110px;">Aeg</th>
+                  <th style="width:110px;">Osa</th>
+                  <th>Agenda / tegevus</th>
+                  <th style="width:220px;">Õpifookus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>15 min</td>
+                  <td>5.1</td>
+                  <td><a class="step-link" href="#" data-view-target="view-projekt-sissejuhatus">Sissejuhatus ja eelrefleksioon</a></td>
+                  <td>Vastutus ja teostatavus</td>
+                </tr>
+                <tr>
+                  <td>45 min</td>
+                  <td>5.2</td>
+                  <td><a class="step-link" href="#" data-view-target="view-projekt-louend">Projektilõuend</a></td>
+                  <td>Tervikpilt ja planeerimine</td>
+                </tr>
+                <tr>
+                  <td>30 min</td>
+                  <td>5.3</td>
+                  <td><a class="step-link" href="#" data-view-target="view-projekt-eelarve">Minieelarve</a></td>
+                  <td>Ressursitaju</td>
+                </tr>
+                <tr>
+                  <td>30 min</td>
+                  <td>5.4</td>
+                  <td><a class="step-link" href="#" data-view-target="view-projekt-tegutsemine">Tegutsemisplaan</a></td>
+                  <td>Vastutus ja järgmised sammud</td>
+                </tr>
+                <tr>
+                  <td>30 min</td>
+                  <td>5.5</td>
+                  <td><a class="step-link" href="#" data-view-target="view-projekt-jatkusuutlikkus">Jätkusuutlikkuse rada</a></td>
+                  <td>Pika vaate mõtlemine</td>
+                </tr>
+                <tr>
+                  <td>15–20 min</td>
+                  <td>5.6</td>
+                  <td><a class="step-link" href="#" data-view-target="view-projekt-kokkuvote">Kokkuvõte ja jagamine</a></td>
+                  <td>Selgus ja valmisolek</td>
+                </tr>
+                <tr class="schedule-total">
+                  <td>2 h 45 min – 3 h 10 min</td>
+                  <td>—</td>
+                  <td><strong>Kogumaht</strong></td>
+                  <td>Projektiplaneerimise moodul</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <div class="card">
+            <h2 class="section-title" style="margin-top:0;">Õpieesmärgid ja materjalid</h2>
+            <ul>
+              <li>Õpilane oskab koostada oma idee elluviimiseks lihtsa projektiplaani.</li>
+              <li>Õpilane oskab hinnata nii rahalisi kui mitterahalisi ressursse.</li>
+              <li>Õpilane oskab jagada vastutusi ja sõnastada realistlikke tegevussamme.</li>
+              <li>Õpilane mõistab, kuidas projekt võiks kesta ka pärast esmast esitlust.</li>
+            </ul>
+            <p><strong>Materjalid:</strong> projektilõuend, minieelarve mall, tegutsemisplaan, jätkusuutlikkuse rada, post-it’id, markerid, A3/A2 lehed või digitaalsed mallid.</p>
+
+            <div class="resource-box">
+              <h4>Töölehed</h4>
+              <p class="resource-intro">Projekt ja ressursid mooduli tööriistad aitavad teha ideest elluviidava algatuse.</p>
+              <ul class="resource-list">
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">🗂️</span> Projektilõuend</div>
+                    <div class="footer-note">Koondab ühele lehele probleemi, sihtrühma, tegevused, rollid, ressursid, mõju ja edu kriteeriumid.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">💶</span> Minieelarve</div>
+                    <div class="footer-note">Aitab hinnata kulusid, allikaid ja prioriteetsust realistlikult.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">🗓️</span> Tegutsemisplaan</div>
+                    <div class="footer-note">Aitab sõnastada viis konkreetset sammu, vastutajad, tähtajad ja edu tunnused.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">🌱</span> Jätkusuutlikkuse rada</div>
+                    <div class="footer-note">Aitab mõelda, kellele projekt jääb kasulikuks, kuidas see kasvab ja mis on järgmine praktiline samm.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div id="view-projekt-sissejuhatus" class="view">
+        <article class="step" id="projekt-sissejuhatus">
+          <a class="back-link" href="#" data-view-target="view-moodul5">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>5.1 Sissejuhatus ja eelrefleksioon</h3><div class="time">15 min</div></div>
+          <p><strong>Eesmärk:</strong> mõista, mida tähendab vastutus idee elluviimisel ja miks kõik ideed ei muutu automaatselt projektiks.</p>
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Arutle küsimuste üle: mis eristab ideed, mis jääb paberile, ideest, mis viiakse ellu?</li>
+            <li>Too näide väikesest algatusest, mis töötas just seetõttu, et see oli realistlik.</li>
+          </ol>
+          <div class="label">Õpetaja tegevus</div>
+          <p>Ava teema vastutuse ja teostatavuse kaudu. Rõhuta, et ressurss ei tähenda ainult raha, vaid ka inimesi, ruume, usaldust ja koostööd.</p>
+          <div class="label">Fookus</div>
+          <ul><li>Idee peab muutuma teoks.</li><li>Projekt algab selgusest, mitte ainult inspiratsioonist.</li></ul>
+        </article>
+      </div>
+
+      <div id="view-projekt-louend" class="view">
+        <article class="step" id="projekt-louend">
+          <a class="back-link" href="#" data-view-target="view-moodul5">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>5.2 Projektilõuend</h3><div class="time">45 min</div></div>
+          <p><strong>Eesmärk:</strong> koondada kogu idee elluviimise plaan ühele visuaalsele lõuendile.</p>
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Täitke koos tiimiga projektilõuend: probleem, sihtrühm, lahendus, tegevused, rollid, ressursid, partnerid ja mõju.</li>
+            <li>Kasutage post-it’e või jagage lõuendi osad tiimiliikmete vahel.</li>
+          </ol>
+          <div class="label">Õpetaja tegevus</div>
+          <p>Küsi täpsustavaid küsimusi ja too näiteid. Aita hoida pilti terviklikuna, mitte üksikute tegevuste loeteluna.</p>
+          <div class="label">Fookus</div>
+          <ul><li>Tervikpilt enne detaili.</li><li>Visuaalne selgus aitab tiimil paremini mõelda.</li></ul>
+        </article>
+      </div>
+
+      <div id="view-projekt-eelarve" class="view">
+        <article class="step" id="projekt-eelarve">
+          <a class="back-link" href="#" data-view-target="view-moodul5">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>5.3 Minieelarve</h3><div class="time">30 min</div></div>
+          <p><strong>Eesmärk:</strong> hinnata idee elluviimiseks vajalikke ressursse ja kulusid realistlikult.</p>
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Kirjutage välja vajalikud esemed, teenused või tegevused.</li>
+            <li>Lisage hinnanguline kulu, allikas ja prioriteetsus.</li>
+            <li>Mõelge, mida saab taotleda, laenata, taaskasutada või teha koostöös.</li>
+          </ol>
+          <div class="label">Õpetaja tegevus</div>
+          <p>Julgusta realistilisust. Kui tiim jääb umbmääraseks, küsi: mis on tegelikult vajalik ja mis on lihtsalt tore lisand?</p>
+          <div class="label">Fookus</div>
+          <ul><li>Ressursitaju enne unistamist.</li><li>Raha on ainult üks osa ressurssidest.</li></ul>
+        </article>
+      </div>
+
+      <div id="view-projekt-tegutsemine" class="view">
+        <article class="step" id="projekt-tegutsemine">
+          <a class="back-link" href="#" data-view-target="view-moodul5">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>5.4 Tegutsemisplaan</h3><div class="time">30 min</div></div>
+          <p><strong>Eesmärk:</strong> sõnastada konkreetsed sammud, vastutajad ja tähtajad.</p>
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Pange kirja vähemalt viis sammu.</li>
+            <li>Lisage iga sammu juurde vastutaja, tähtaeg ja edu tunnus.</li>
+            <li>Arutage, mida teha siis, kui midagi läheb plaanitust erinevalt.</li>
+          </ol>
+          <div class="label">Õpetaja tegevus</div>
+          <p>Aita tiimil jagada vastutus päriselt laiali. Kui kõik jääb ühe inimese kanda, suuna tasakaalustama rolle.</p>
+          <div class="label">Fookus</div>
+          <ul><li>Väikesed sammud loovad liikumise.</li><li>Hea plaan on konkreetne ja mõõdetav.</li></ul>
+        </article>
+      </div>
+
+      <div id="view-projekt-jatkusuutlikkus" class="view">
+        <article class="step" id="projekt-jatkusuutlikkus">
+          <a class="back-link" href="#" data-view-target="view-moodul5">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>5.5 Jätkusuutlikkuse rada</h3><div class="time">30 min</div></div>
+          <p><strong>Eesmärk:</strong> mõelda läbi, kuidas projekt võiks elada edasi ka pärast esmast elluviimist või esitlust.</p>
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Arutage: kellele see projekt on kasulik pikas plaanis?</li>
+            <li>Mõelge, kuidas see võiks korduda, kasvada või edasi areneda.</li>
+            <li>Pange kirja olemasolevad ressursid, toetajad ja järgmine praktiline samm järgmise 30 päeva jooksul.</li>
+          </ol>
+          <div class="label">Õpetaja tegevus</div>
+          <p>Paku näiteid väikestest, aga kestvatest algatustest. Suuna tiimi nägema võrgustikku enda ümber, mitte ainult oma klassi või rühma.</p>
+          <div class="label">Fookus</div>
+          <ul><li>Pikk vaade annab projektile kaalu.</li><li>Jätkusuutlikkus tähendab edasi elavat kasu, mitte ainult suurt plaani.</li></ul>
+        </article>
+      </div>
+
+      <div id="view-projekt-kokkuvote" class="view">
+        <article class="step" id="projekt-kokkuvote">
+          <a class="back-link" href="#" data-view-target="view-moodul5">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>5.6 Kokkuvõte ja jagamine</h3><div class="time">15–20 min</div></div>
+          <p><strong>Eesmärk:</strong> koondada loodud plaan ühiseks arusaamaks ja valmistuda järgmisteks sammudeks.</p>
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Esitle lühidalt oma projekti tervikpilti.</li>
+            <li>Jaga, mis on teie järgmine päris samm.</li>
+            <li>Kuula teiste tiimide ideid ja märka võimalikke koostöökohti.</li>
+          </ol>
+          <div class="label">Õpetaja tegevus</div>
+          <p>Aita tiimidel sõnastada selge lõppkokkuvõte: mida nad teevad, kellega, millal ja millega. Tõsta esile seos järgmise mooduliga.</p>
+          <div class="label">Fookus</div>
+          <ul><li>Selgus enne edasiliikumist.</li><li>Projekt peab tunduma päriselt tehtav.</li></ul>
+        </article>
+      </div>
+
+
+
+      <div id="view-moodul6" class="view">
+        <section class="hero">
+          <div class="eyebrow">Moodul 6</div>
+          <h2>SÄRTS JA PEEGELDUS</h2>
+          <p class="lead">Mooduli eesmärk on luua tähenduslik lõpetusprotsess, kus noored saavad esitleda oma tööd, saada toetavat tagasisidet ning mõtestada oma õppimist, mõju ja järgmisi samme. Fookus on mitte ainult tulemusel, vaid ka loomisprotsessil, omanikutundel ja sellel, mis projektist edasi elab.</p>
+        </section>
+
+        <section>
+          <div class="card">
+            <h2 class="section-title" style="margin-top:0;">Mooduli tunnikava</h2>
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th style="width:110px;">Aeg</th>
+                  <th style="width:110px;">Osa</th>
+                  <th>Agenda / tegevus</th>
+                  <th style="width:220px;">Õpifookus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>45–60 min</td><td>6.1</td><td><a class="step-link" href="#" data-view-target="view-sarts-esitlus">Esitlus (pitch, demo või plakat)</a></td><td>Särts, eneseväljendus</td></tr>
+                <tr><td>20–30 min</td><td>6.2</td><td><a class="step-link" href="#" data-view-target="view-sarts-tagasiside">Tagasisidekaart ja kuulamine</a></td><td>Konstruktiivne tagasiside</td></tr>
+                <tr><td>20–30 min</td><td>6.3</td><td><a class="step-link" href="#" data-view-target="view-sarts-refleksioon">Isiklik refleksioon</a></td><td>Õppimise mõtestamine</td></tr>
+                <tr><td>20–30 min</td><td>6.4</td><td><a class="step-link" href="#" data-view-target="view-sarts-mojurada">Mõjuraja skeem</a></td><td>Mõju ja omanikutunne</td></tr>
+                <tr><td>15–30 min</td><td>6.5</td><td><a class="step-link" href="#" data-view-target="view-sarts-jargmine">Järgmised sammud ja tähistamine</a></td><td>Edasiliikumine</td></tr>
+                <tr class="schedule-total"><td>2 h – 3 h</td><td>—</td><td><strong>Kogumaht</strong></td><td>Lõpetav ja koondav moodul</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <div class="card">
+            <h2 class="section-title" style="margin-top:0;">Õpieesmärgid ja materjalid</h2>
+            <ul>
+              <li>Õpilane oskab esitleda oma projekti lühidalt, selgelt ja mõjusalt.</li>
+              <li>Õpilane oskab anda ja vastu võtta konstruktiivset tagasisidet.</li>
+              <li>Õpilane oskab mõtestada oma õppimist, panust ja arengut.</li>
+              <li>Õpilane oskab kirjeldada, millist mõju projekt loob kasutajale ja kogukonnale.</li>
+              <li>Õpilane sõnastab vähemalt ühe järgmise praktilise sammu.</li>
+            </ul>
+            <p><strong>Materjalid:</strong> pitch’i mall, tagasisidekaart, refleksioonileht, mõjuraja skeem, plakatid või projektor, kirjutusvahendid, kleebised või hääletustäpid, soovi korral muusika ja tunnustuselemendid.</p>
+
+            <div class="resource-box">
+              <h4>Töölehed</h4>
+              <p class="resource-intro">Särtsi ja peegelduse tööriistad aitavad projekti esitleda, mõju mõtestada ja otsustada, mis saab edasi.</p>
+              <ul class="resource-list">
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">🎤</span> Pitch’i mall</div>
+                    <div class="footer-note">Aitab esitada idee süsteemselt: probleem, lahendus, mõju, testimine ja järgmine samm.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">💬</span> Tagasisidekaart</div>
+                    <div class="footer-note">Aitab kuulajatel sõnastada, mis kõnetas, mis jäi segaseks ja mida tahaks veel näha.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">🪞</span> Refleksioonileht</div>
+                    <div class="footer-note">Aitab mõtestada suurimat avastust, uhkust, arengut ja seda, mida teeksid järgmisel korral teisiti.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">🧭</span> Mõjuraja skeem</div>
+                    <div class="footer-note">Aitab kaardistada teekonna: probleem → meie tegevus → kasutaja reaktsioon → kogukondlik muutus.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div class="card">
+            <h2 class="section-title" style="margin-top:0;">Märkus õpetajale</h2>
+            <p>See moodul ei ole ainult „lõpuaktus”. Selle kvaliteet määrab, kas õppija tajub protsessi päriselt enda omana. Hoia fookuses nii tähistamine kui ka aus refleksioon: mida me tegime, mida õppisime, mida see muudab ja mis elab edasi.</p>
+          </div>
+        </section>
+      </div>
+
+      <div id="view-sarts-esitlus" class="view">
+        <article class="step" id="sarts-esitlus">
+          <a class="back-link" href="#" data-view-target="view-moodul6">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>6.1 Esitlus (Särts)</h3><div class="time">45–60 min</div></div>
+          <p><strong>Eesmärk:</strong> esitleda oma projekti selgelt, süsteemselt ja mõjusalt.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Viimistlege oma esitlus: pitch, demo, plakat või visuaalkaart.</li>
+            <li>Esitlege struktuuri järgi: probleem → lahendus → mõju → katsetus → mis edasi.</li>
+            <li>Kuulake küsimusi ja vastake lühidalt ning selgelt.</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Toeta tiime selge esitlusraamiga. Vajadusel aita hoida esitlus lühike, kuid arusaadav. Julgusta kasutama visuaale ja näitama prototüüpi või selle loogikat.</p>
+
+          <div class="label">Fookus</div>
+          <ul>
+            <li>Särts ei tähenda ainult esinemisjulgust, vaid ka selget ideed.</li>
+            <li>Kuulaja peab aru saama, miks see projekt loeb.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div id="view-sarts-tagasiside" class="view">
+        <article class="step" id="sarts-tagasiside">
+          <a class="back-link" href="#" data-view-target="view-moodul6">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>6.2 Tagasiside</h3><div class="time">20–30 min</div></div>
+          <p><strong>Eesmärk:</strong> saada ausat ja konstruktiivset tagasisidet, mis toetab õppimist ja projekti järgmisi samme.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Kuula teisi tiime tähelepanelikult.</li>
+            <li>Täida tagasisidekaart: mis kõnetas, mis jäi segaseks, mida tahaks veel näha.</li>
+            <li>Võta vastu tagasiside ilma kohe kaitsmata oma ideed.</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Loo hinnanguvaba ja toetav õhkkond. Vajadusel paku tagasiside andmiseks vaikset kirjutamise vormi või paarijagamist, kui suur ring tundub liiga keeruline.</p>
+
+          <div class="label">Fookus</div>
+          <ul>
+            <li>Tagasiside peab aitama edasi liikuda, mitte lihtsalt arvamust avaldada.</li>
+            <li>Kuulamine on sama oluline kui rääkimine.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div id="view-sarts-refleksioon" class="view">
+        <article class="step" id="sarts-refleksioon">
+          <a class="back-link" href="#" data-view-target="view-moodul6">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>6.3 Refleksioon</h3><div class="time">20–30 min</div></div>
+          <p><strong>Eesmärk:</strong> mõtestada isiklikku õppimist, panust ja arengut kogu protsessi jooksul.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Täida refleksioonileht individuaalselt.</li>
+            <li>Vasta küsimustele: mis oli minu suurim avastus, mille üle tunnen uhkust, mida teeksin teisiti, kuidas ma kasvasin inimesena?</li>
+            <li>Soovi korral jaga mõnda mõtet paarilisega või ringis.</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Anna refleksiooniks rahulik aeg ja piisavalt ruumi. Rõhuta, et peegeldus ei pea olema pikk, kuid see peab olema aus.</p>
+
+          <div class="label">Fookus</div>
+          <ul>
+            <li>Tulemus ei ole ainus õppimise allikas.</li>
+            <li>Oluline on märgata nii oskusi kui mõtteviisi muutust.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div id="view-sarts-mojurada" class="view">
+        <article class="step" id="sarts-mojurada">
+          <a class="back-link" href="#" data-view-target="view-moodul6">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>6.4 Mõjurada</h3><div class="time">20–30 min</div></div>
+          <p><strong>Eesmärk:</strong> mõista, kuidas projekt mõjutab kasutajat, kogukonda ja laiemat keskkonda.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Joonistage skeem: probleem → meie tegevus → kasutaja reaktsioon → kogukondlik muutus.</li>
+            <li>Arutage, mida teie projekt päriselt muudab ja kelle jaoks.</li>
+            <li>Sõnastage, milline mõju võiks avalduda kohe ja milline pikemas plaanis.</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Aita õpilastel minna kaugemale lihtsast „tegime ägeda asja” tasandist. Suuna neid nägema mõju kasutaja kogemusele, grupile ja kogukonnale.</p>
+
+          <div class="label">Fookus</div>
+          <ul>
+            <li>Mõju ei ole ainult tulemus, vaid muutus kellegi kogemuses või võimalustes.</li>
+            <li>See samm tugevdab omanikutunnet ja vastutust.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div id="view-sarts-jargmine" class="view">
+        <article class="step" id="sarts-jargmine">
+          <a class="back-link" href="#" data-view-target="view-moodul6">← Tagasi mooduli ülevaatesse</a>
+          <div class="step-header"><h3>6.5 Järgmised sammud ja tähistamine</h3><div class="time">15–30 min</div></div>
+          <p><strong>Eesmärk:</strong> määrata järgmine praktiline samm ja lõpetada protsess tähenduslikult.</p>
+
+          <div class="label">Õpilase tegevus</div>
+          <ol>
+            <li>Kirjuta üles üks konkreetne samm, mille võtad järgmise 30 päeva jooksul.</li>
+            <li>Jaga seda soovi korral teistega või kinnita ühisele seinale.</li>
+            <li>Osale lõpetuses ja tunnustamises.</li>
+          </ol>
+
+          <div class="label">Õpetaja tegevus</div>
+          <p>Tee nähtavaks, et protsess ei lõpe ainult esitlusega. Tunnusta igat pingutust ja panust, mitte ainult kõige silmapaistvamat tulemust. Võid kasutada kleebiseid, aplausi, väikest tseremooniat või lihtsalt sõnalist tunnustust.</p>
+
+          <div class="label">Fookus</div>
+          <ul>
+            <li>Lõpetus peab andma energiat, mitte tunde, et kõik lihtsalt sai läbi.</li>
+            <li>Järgmine samm teeb õppimise ja projekti päriselt elavaks.</li>
+          </ul>
+        </article>
+      </div>
+
+</main>
   </div>
 
   <script>
