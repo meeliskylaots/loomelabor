@@ -310,6 +310,38 @@
       font-size: 0.95rem;
     }
 
+    .principles-box {
+      margin: 18px 0 24px;
+      padding: 18px;
+      background: #f4efe8;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+
+    .principles-box h3 {
+      margin: 0 0 10px;
+      font-size: 1.05rem;
+    }
+
+    .principles-list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .teacher-note {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #faf7f2;
+      border: 1px solid var(--line);
+    }
+
+    .teacher-note strong {
+      color: var(--accent);
+    }
+
     .resource-box {
       margin-top: 18px;
       padding: 18px;
@@ -438,6 +470,23 @@
       <div class="brand">Loomelabor</div>
       <h1>Kursuse käsiraamat</h1>
       <p>6 moodulit. Iga moodul avaneb eraldi käsiraamatu lehena.</p>
+      <div class="nav-title">Läbiv loogika</div>
+      <p style="margin-bottom:14px;">mina → probleem → ideed → prototüüp → projekt → mõju</p>
+
+      <div class="nav-title">Alus</div>
+      <nav>
+        <div class="module-group" data-module="tuum">
+          <div class="module-row">
+            <button type="button" class="module-button" data-view-target="view-tuum">Loomelabori tuum</button>
+            <button type="button" class="module-toggle" aria-expanded="false">+</button>
+          </div>
+          <div class="subnav">
+            <a href="#tuum-pohimotted">Põhimõtted</a>
+            <a href="#tuum-loogika">Loogika</a>
+            <a href="#tuum-innovatsioon">Innovatsiooni filter</a>
+          </div>
+        </div>
+      </nav>
 
       <div class="nav-title">Moodulid</div>
       <nav>
@@ -535,11 +584,77 @@
     </aside>
 
     <main>
+      <div id="view-tuum" class="view">
+        <section class="hero">
+          <div class="eyebrow">Alus</div>
+          <h2>LOOMELABORI TUUM</h2>
+          <p class="lead">See ei ole lihtsalt kursus. See on protsess, kus õppija liigub iseendast tähendusliku mõjuni, kasutades loovust, süsteemset mõtlemist ja olemasolevaid ressursse.</p>
+        </section>
+
+        <section id="tuum-pohimotted" class="card">
+          <h2 class="section-title">Põhimõtted</h2>
+          <ul>
+            <li>Alustame inimesest, mitte ideest.</li>
+            <li>Probleem peab olema päris ja tähenduslik.</li>
+            <li>Idee väärtus tekib mõjust, mitte uudsusest.</li>
+            <li>Ressurss on laiem kui raha: inimesed, ruum, aeg, oskused.</li>
+            <li>Testimine ja muutmine on protsessi osa.</li>
+          </ul>
+        </section>
+
+        <section id="tuum-loogika" class="card">
+          <h2 class="section-title">Loogika</h2>
+          <p>mina → probleem → ideed → prototüüp → projekt → mõju</p>
+          <p class="footer-note">Iga samm valmistab ette järgmise. Kui üks jääb nõrgaks, kannatab kogu protsess.</p>
+        </section>
+
+        <section id="tuum-innovatsioon" class="card">
+          <p class="footer-note"><strong>Kasutus:</strong> kasuta seda filtrit igas moodulis (eriti 3.4, 4 ja 5), et vältida nõrku või pealiskaudseid lahendusi.</p>
+          <h2 class="section-title">Innovatsiooni filter</h2>
+          <ul>
+            <li>Kas see lahendab päris probleemi?</li>
+            <li>Kas see muudab midagi kasutaja jaoks?</li>
+            <li>Kas see kasutab olemasolevaid ressursse targalt?</li>
+            <li>Kas see väldib lihtsalt "veel ühe ürituse" tegemist?</li>
+            <li>Kas seda saab testida väikese sammuna?</li>
+          </ul>
+
+          <div class="resource-box">
+            <h4>Innovatsiooni kontroll – tööleht</h4>
+            <p class="resource-intro">Kasuta seda enne idee valikut või prototüüpi, et otsustada, kas idee on piisavalt tugev.</p>
+            <ul class="resource-list">
+              <li class="resource-item">
+                <div>
+                  <div class="resource-name"><span class="resource-icon">🧠</span> Innovatsiooni kontrolltööleht</div>
+                  <div class="footer-note">Hinda ideed skaalal (1–5), põhjenda ja tee otsus: kas liigume edasi, muudame või loobume.</div>
+                </div>
+                <div class="resource-actions">
+                  <a href="#" class="btn">Laadi alla</a>
+                  <a href="#" class="btn btn-primary">Ava veebis</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
       <div id="view-moodul1" class="view active-view">
         <section class="hero">
           <div class="eyebrow">Moodul 1</div>
           <h2>SÜÜDE</h2>
           <p class="lead">Selle mooduli eesmärk on aidata õpilasel avastada oma tugevused, väärtused ja sisemine motivatsioon, et tekiks isiklik seos tulevaste probleemide ja teemadega. Süüde loob aluse järgmisele etapile, kus valitakse probleem ja meeskond.</p>
+        </section>
+
+        <section>
+          <div class="principles-box">
+            <h3>Loomelabori tuum (kontroll)</h3>
+            <ul class="principles-list">
+              <li>Kas see lähtub päriselt inimesest, mitte lihtsalt ideest?</li>
+              <li>Kas see probleem on tähenduslik ja päris?</li>
+              <li>Kas lahendus looks reaalse muutuse, mitte lihtsalt tegevuse?</li>
+              <li>Kas kasutame olemasolevaid ressursse targalt?</li>
+              <li>Kas see on testitav ja arendatav, mitte lõplik kohe?</li>
+            </ul>
+          </div>
         </section>
 
         <section>
@@ -661,7 +776,6 @@
                   </div>
                 </li>
               </ul>
-              </ul>
             </div>
           </div>
         </section>
@@ -678,7 +792,11 @@
         <section class="hero">
           <div class="eyebrow">Moodul 2</div>
           <h2>FOOKUS</h2>
-          <p class="lead">Mooduli eesmärk on aidata õpilasel märgata, sõnastada ja mõista kasutajakeskset probleemi, mis teda isiklikult kõnetab ja millele ta soovib hiljem lahendust luua. Fookus on disainmõtlemise define-etapp, kus probleem muutub konkreetseks ja kasutaja nähtavaks. </p>
+          <p class="lead">Mooduli eesmärk on aidata õpilasel märgata, sõnastada ja mõista kasutajakeskset probleemi, mis teda isiklikult kõnetab ja millele ta soovib hiljem lahendust luua. Fookus on disainmõtlemise define-etapp, kus probleem muutub konkreetseks ja kasutaja nähtavaks.</p>
+        </section>
+
+        <section>
+          <div class="teacher-note"><strong>Õpetajale:</strong> kui grupp liigub liiga kiiresti lahenduste juurde, aeglusta protsessi ja too nad tagasi küsimuse juurde: miks see probleem on siiani alles ning kelle jaoks see päriselt oluline on?</div>
         </section>
 
         <section>
@@ -936,7 +1054,11 @@
         <section class="hero">
           <div class="eyebrow">Moodul 3</div>
           <h2>LÄBIMURRE</h2>
-          <p class="lead">Mooduli eesmärk on aidata õppijal liikuda probleemi mõistmiselt loovate ideede ja esmase lahendussuuna leidmiseni. Läbimurre on disainmõtlemise ideatsiooni etapp, kus fookus on kvantiteedil enne kvaliteeti ning kujutlusvõime, empaatia ja süsteemne mõtlemine ühendatakse lahenduse leidmiseks. </p>
+          <p class="lead">Mooduli eesmärk on aidata õppijal liikuda probleemi mõistmiselt loovate ideede ja esmase lahendussuuna leidmiseni. Läbimurre on disainmõtlemise ideatsiooni etapp, kus fookus on kvantiteedil enne kvaliteeti ning kujutlusvõime, empaatia ja süsteemne mõtlemine ühendatakse lahenduse leidmiseks.</p>
+        </section>
+
+        <section>
+          <div class="teacher-note"><strong>Õpetajale:</strong> selles etapis ei otsita veel täiuslikku lahendust. Hoia ajurünnakus kriitika pausil ja rõhuta, et esimesed toored või ebatavalised ideed võivad viia kõige tugevama lahenduseni.</div>
         </section>
 
         <section>
@@ -973,8 +1095,8 @@
                 <tr>
                   <td>20–30 min</td>
                   <td>3.4</td>
-                  <td><a class="step-link" href="#" data-view-target="view-labimurre-valik">Fookusvalik</a></td>
-                  <td>Valik ja põhjendus</td>
+                  <td><a class="step-link" href="#" data-view-target="view-labimurre-valik">Fookusvalik: mõju vs teostatavus</a></td>
+                  <td>Teadlik otsus ja prioriseerimine</td>
                 </tr>
                 <tr>
                   <td>20–30 min</td>
@@ -1027,7 +1149,7 @@
                 <li class="resource-item">
                   <div>
                     <div class="resource-name"><span class="resource-icon">🧪</span> Fookusvalik</div>
-                    <div class="footer-note">Aitab hinnata ideid loovuse, vajalikkuse ja teostatavuse järgi. </div>
+                    <div class="footer-note">Aitab võrrelda ideid mõju ja teostatavuse järgi ning valida edasiarendamiseks kõige mõjusama realistliku lahenduse.</div>
                   </div>
                   <div class="resource-actions">
                     <a href="#" class="btn">Laadi alla</a>
@@ -1121,18 +1243,34 @@
       <div id="view-labimurre-valik" class="view">
         <article class="step" id="labimurre-valik">
           <a class="back-link" href="#" data-view-target="view-moodul3">← Tagasi mooduli ülevaatesse</a>
-          <div class="step-header"><h3>3.4 Fookusvalik</h3><div class="time">20–30 min</div></div>
-          <p><strong>Eesmärk:</strong> teha teadlik valik, millist ideed edasi arendada.</p>
+          <div class="step-header"><h3>3.4 Fookusvalik: mõju vs teostatavus</h3><div class="time">20–30 min</div></div>
+          <p><strong>Eesmärk:</strong> teha teadlik valik, millist ideed tasub järgmises moodulis prototüüpida.</p>
+
           <div class="label">Õpilase tegevus</div>
           <ol>
-            <li>Võrrelge top-ideid küsimuste abil: kas see lahendab tuumprobleemi, kas see on teostatav, kas see on eristuv?</li>
-            <li>Valige üks kuni kolm ideed, millel on kõige suurem potentsiaal.</li>
-            <li>Põhjendage oma valik lühidalt kirjalikult. </li>
+            <li>Valige 3–5 ideed, mis jäid pärast sorteerimist kõige tugevamalt kõlama.</li>
+            <li>Võrrelge neid nelja küsimuse abil:
+              <ul>
+                <li>Kas see lahendab tuumprobleemi?</li>
+                <li>Kas see looks kasutaja jaoks päriselt muutuse?</li>
+                <li>Kas seda saab järgmises moodulis realistlikult prototüüpida?</li>
+                <li>Kas see eristub lihtsalt tavapärase ürituse või korduse tegemisest?</li>
+              </ul>
+            </li>
+            <li>Paigutage ideed teljele <strong>mõju vs teostatavus</strong>.</li>
+            <li>Valige üks kuni kolm ideed, mille mõju on võimalikult suur ja mida on realistlik testida.</li>
+            <li>Põhjendage oma valik lühidalt kirjalikult: miks just see idee väärib edasiarendamist?</li>
           </ol>
+
           <div class="label">Õpetaja tegevus</div>
-          <p>Hoia gruppi valiku juures. Kui tekib ummik, tuleta meelde, et eesmärk ei ole leida täiuslikku lahendust, vaid selline suund, mida saab järgmises moodulis prototüüpida.</p>
+          <p>Aita õpilastel eristada „äge idee” ja „mõjukas idee”. Küsi: kelle jaoks see päriselt midagi muudab, mida see olemasolevaga võrreldes teisiti teeb ja kas seda saab järgmises moodulis päriselt testida. Kui grupp jääb kinni ainult meeldimisse, too nad tagasi kasutaja, mõju ja teostatavuse juurde.</p>
+
           <div class="label">Fookus</div>
-          <ul><li>Valik peab olema põhjendatud.</li><li>Lõplikkus ei ole oluline, edasi liikumine on.</li></ul>
+          <ul>
+            <li>Valik ei tohi sündida ainult tunde või populaarsuse põhjal.</li>
+            <li>Eelistada tasub ideed, mis kasutab ressursse targalt ja loob päriselt muutust.</li>
+            <li>Fookusvalik on sild ideede genereerimisest prototüüpimiseni.</li>
+          </ul>
         </article>
       </div>
 
@@ -1166,7 +1304,7 @@
             <li>Vastake refleksiooniküsimustele: mis meeldis, mida õppisime, mis üllatas, mis võiks olla järgmine samm? </li>
           </ol>
           <div class="label">Õpetaja tegevus</div>
-          <p>Tunnusta ideid, mitte ainult tugevaid esitlejaid. Kui grupp jääb kinni „turvalisse” lahendusse, julgusta nägema alternatiive ja potentsiaali edasiarenduseks. fileciteturn3file9</p>
+          <p>Tunnusta ideid, mitte ainult tugevaid esitlejaid. Kui grupp jääb kinni „turvalisse” lahendusse, julgusta nägema alternatiive ja potentsiaali edasiarenduseks.</p>
           <div class="label">Fookus</div>
           <ul><li>Tagasiside peab aitama edasi liikuda.</li><li>Refleksioon valmistab ette prototüüpimise.</li></ul>
         </article>
@@ -1347,6 +1485,10 @@
         </section>
 
         <section>
+          <div class="teacher-note"><strong>Õpetajale:</strong> rõhuta algusest peale, et prototüüp peab olema kiire, odav ja testitav. Kui tiim jääb kinni viimistlemisse, küsi: mida on vaja näha, et saaksime juba täna midagi päriselt proovida?</div>
+        </section>
+
+        <section>
           <div class="card">
             <h2 class="section-title" style="margin-top:0;">Mooduli tunnikava</h2>
             <table class="schedule-table">
@@ -1418,11 +1560,52 @@
 
             <div class="resource-box">
               <h4>Töölehed</h4>
+              <p class="resource-intro">Prototüübi mooduli tööriistad aitavad ideed konkretiseerida, testida ja tagasiside põhjal parandada.</p>
               <ul class="resource-list">
                 <li class="resource-item">
                   <div>
-                    <div class="resource-name"><span class="resource-icon">🧩</span> Prototüübi plaan</div>
-                    <div class="footer-note">Aitab määrata, mida ja kuidas testida.</div>
+                    <div class="resource-name"><span class="resource-icon">🧩</span> Prototüübikaart</div>
+                    <div class="footer-note">Aitab kirjeldada idee esmase kuju: kellele see on, millist probleemi see lahendab, kuidas see toimib ja milline võiks olla kasutajakogemus.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">🧰</span> Materjalikaart</div>
+                    <div class="footer-note">Aitab planeerida, milliseid materjale ja vahendeid on prototüübi loomiseks vaja ning kust need saada.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">🧪</span> Testimiskava</div>
+                    <div class="footer-note">Aitab läbi mõelda, keda testida, mida tahame teada saada, kuidas testime ja kuidas tagasisidet kogume.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">💬</span> Tagasisidevorm</div>
+                    <div class="footer-note">Aitab koguda testijatelt arusaadavat tagasisidet: mis meeldis, mis jäi segaseks ja mida tuleks muuta.</div>
+                  </div>
+                  <div class="resource-actions">
+                    <a href="#" class="btn">Laadi alla</a>
+                    <a href="#" class="btn btn-primary">Ava veebis</a>
+                  </div>
+                </li>
+                <li class="resource-item">
+                  <div>
+                    <div class="resource-name"><span class="resource-icon">🔁</span> Iteratsioonileht</div>
+                    <div class="footer-note">Aitab pärast testimist sõnastada, milline tagasiside jäi kõlama, mida otsustati muuta ja mida uus versioon sisaldab.</div>
                   </div>
                   <div class="resource-actions">
                     <a href="#" class="btn">Laadi alla</a>
@@ -1566,6 +1749,10 @@
           <div class="eyebrow">Moodul 5</div>
           <h2>PROJEKT JA RESSURSID</h2>
           <p class="lead">Mooduli eesmärk on aidata õpilastel planeerida oma idee elluviimist, hinnata vajalikke ressursse, jagada vastutused ja mõelda läbi, kuidas projekt võiks päriselt edasi elada. Fookus on praktilisel kavandamisel ja realistlikel sammudel.</p>
+        </section>
+
+        <section>
+          <div class="teacher-note"><strong>Õpetajale:</strong> hea projekt ei tähenda suurt eelarvet. Küsi igas etapis, mida saab teha olemasolevate inimeste, ruumide, oskuste ja koostöö abil, enne kui hakatakse otsima lisaraha või uusi vahendeid.</div>
         </section>
 
         <section>
@@ -1802,6 +1989,10 @@
           <div class="eyebrow">Moodul 6</div>
           <h2>SÄRTS JA PEEGELDUS</h2>
           <p class="lead">Mooduli eesmärk on luua tähenduslik lõpetusprotsess, kus noored saavad esitleda oma tööd, saada toetavat tagasisidet ning mõtestada oma õppimist, mõju ja järgmisi samme. Fookus on mitte ainult tulemusel, vaid ka loomisprotsessil, omanikutundel ja sellel, mis projektist edasi elab.</p>
+        </section>
+
+        <section>
+          <div class="teacher-note"><strong>Õpetajale:</strong> lõpuesitlus ei ole ainult tulemuse näitamine. Hoia nähtaval kogu teekond: kust alustati, mida muudeti, mida õpiti ja mis võiks sellest projektist edasi elada.</div>
         </section>
 
         <section>
