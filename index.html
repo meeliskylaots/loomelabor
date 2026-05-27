@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Loomelabor – Moodul 1: Süüde</title>
+  <title>Loomelabor – kursuse käsiraamat</title>
   <style>
     :root {
       --bg: #f7f4ef;
@@ -442,10 +442,351 @@
       text-decoration: underline;
     }
 
+
+    .top-actions,
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .btn-quiet {
+      background: #fbfaf8;
+    }
+
+    .start-grid,
+    .module-card-grid,
+    .design-grid,
+    .mode-grid,
+    .summary-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .start-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin: 20px 0 8px;
+    }
+
+    .module-card-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .design-grid {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .mode-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-top: 12px;
+    }
+
+    .summary-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin-top: 12px;
+    }
+
+    .start-card,
+    .module-card,
+    .design-card,
+    .mode-card,
+    .summary-card,
+    .tool-card {
+      background: #fbfaf8;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .start-card h3,
+    .module-card h3,
+    .design-card h3,
+    .mode-card h3,
+    .summary-card h3 {
+      margin: 0 0 6px;
+      font-size: 1.02rem;
+    }
+
+    .start-card p,
+    .module-card p,
+    .design-card p,
+    .mode-card p,
+    .summary-card p {
+      margin: 0;
+      color: #4b5563;
+      font-size: 0.94rem;
+    }
+
+    .module-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 190px;
+    }
+
+    .module-card .btn {
+      margin-top: auto;
+      text-align: center;
+    }
+
+    .module-card-grid .module-card {
+      min-height: unset;
+    }
+
+    @media (min-width: 981px) {
+      .module-card-grid .module-card {
+        display: grid;
+        grid-template-columns: minmax(170px, 0.7fr) minmax(0, 1.8fr) auto;
+        align-items: center;
+        gap: 18px;
+      }
+      .module-card-grid .module-card h3,
+      .module-card-grid .module-card p {
+        margin: 0;
+      }
+      .module-card-grid .module-card .btn {
+        margin-top: 0;
+        white-space: nowrap;
+      }
+    }
+
+    .journey {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 18px;
+    }
+
+    .journey-step {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #dccbb9;
+      border-radius: 999px;
+      padding: 8px 11px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .journey-arrow {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .module-snapshot {
+      margin-bottom: 18px;
+    }
+
+    .module-snapshot .section-title {
+      margin-bottom: 8px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 0;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      padding: 6px 10px;
+      border: 1px solid var(--line);
+      background: #fbfaf8;
+      color: #374151;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .progress-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      padding: 12px;
+      border: 1px solid var(--line);
+      background: #fbfaf8;
+      border-radius: 16px;
+      margin-top: 14px;
+    }
+
+    .progress-strip span {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .progress-strip .current {
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 9px;
+      border-radius: 999px;
+    }
+
+    .tools-compact {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .tool-card h4 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+    }
+
+    .tool-card p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .sidebar .quick-start {
+      display: grid;
+      gap: 8px;
+      margin: 14px 0 20px;
+    }
+
+    .sidebar .quick-start .btn {
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .simple-nav {
+      display: grid;
+      gap: 8px;
+    }
+
+    .simple-nav button {
+      width: 100%;
+      text-align: left;
+    }
+
+
+    /* Mentor layer */
+    .mentor-hero-note {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--accent-soft-2);
+      color: #374151;
+    }
+
+    .mentor-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .mentor-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .mentor-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.04);
+      display: grid;
+      gap: 14px;
+    }
+
+    .mentor-card h3 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+
+    .mentor-card p { margin: 0; }
+
+    .mentor-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .mentor-sections {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .mentor-mini {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      background: #fbfaf8;
+    }
+
+    .mentor-mini strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--accent);
+    }
+
+    .mentor-mini ul,
+    .mentor-mini ol {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+
+    .mentor-downloads {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 2px;
+    }
+
+    .mentor-note {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    @media (max-width: 1100px) {
+      .mentor-grid { grid-template-columns: 1fr; }
+      .mentor-sections { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 1100px) {
+      .start-grid,
+      .design-grid,
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .module-card-grid {
+        grid-template-columns: 1fr;
+      }
+      .mode-grid,
+      .tools-compact {
+        grid-template-columns: 1fr;
+      }
+    }
+
+
     @media (max-width: 980px) {
       .layout {
         grid-template-columns: 1fr;
       }
+      .start-grid,
+      .module-card-grid,
+      .design-grid,
+      .summary-grid { grid-template-columns: 1fr; }
       .sidebar {
         position: relative;
         height: auto;
@@ -469,121 +810,140 @@
     <aside class="sidebar">
       <div class="brand">Loomelabor</div>
       <h1>Kursuse käsiraamat</h1>
-      <p>6 moodulit. Iga moodul avaneb eraldi käsiraamatu lehena.</p>
+      <p>Kasutajasõbralik rada juhendajale ja õppijale. Vali ülevaade, moodul või töölehtede plokk.</p>
+
+      <div class="nav-title">Alusta</div>
+      <div class="quick-start">
+        <a href="#" class="btn btn-primary" data-view-target="view-start">Alusta siit</a>
+        <a href="#" class="btn" data-view-target="view-tuum">Loomelabori tuum</a>
+      </div>
+
       <div class="nav-title">Läbiv loogika</div>
       <p style="margin-bottom:14px;">mina → probleem → ideed → prototüüp → projekt → mõju</p>
 
-      <div class="nav-title">Alus</div>
-      <nav>
-        <div class="module-group" data-module="tuum">
-          <div class="module-row">
-            <button type="button" class="module-button" data-view-target="view-tuum">Loomelabori tuum</button>
-            <button type="button" class="module-toggle" aria-expanded="false">+</button>
-          </div>
-          <div class="subnav">
-            <a href="#tuum-pohimotted">Põhimõtted</a>
-            <a href="#tuum-loogika">Loogika</a>
-            <a href="#tuum-innovatsioon">Innovatsiooni filter</a>
-          </div>
-        </div>
-      </nav>
-
       <div class="nav-title">Moodulid</div>
-      <nav>
-        <div class="module-group open" data-module="moodul1">
-          <div class="module-row">
-            <button type="button" class="module-button active-module" data-view-target="view-moodul1">1. Süüde</button>
-            <button type="button" class="module-toggle" aria-expanded="true">−</button>
-          </div>
-          <div class="subnav">
-            <a href="#avamine">1.1 Avamine</a>
-            <a href="#tugevused">1.2 Tugevused</a>
-            <a href="#vaartused">1.3 Väärtused</a>
-            <a href="#ikigai">1.4 Minu MIKS</a>
-            <a href="#jagamine">1.5 Jagamine</a>
-            <a href="#refleksioon">1.6 Refleksioon</a>
-          </div>
-        </div>
-
-        <div class="module-group" data-module="moodul2">
-          <div class="module-row">
-            <button type="button" class="module-button" data-view-target="view-moodul2">2. Fookus</button>
-            <button type="button" class="module-toggle" aria-expanded="false">+</button>
-          </div>
-          <div class="subnav">
-            <a href="#fookus-käivitamine">2.1 Käivitamine</a>
-            <a href="#fookus-probleemivalik">2.2 Probleemide valik</a>
-            <a href="#fookus-sügavus">2.3 Probleemikaart ja 5× Miks</a>
-            <a href="#fookus-persoona">2.4 Persoona</a>
-            <a href="#fookus-mõjukaart">2.5 Mõjukaart</a>
-            <a href="#fookus-kuusmytsi">2.6 6 mõttemütsi</a>
-            <a href="#fookus-tiimid">2.7 Tiimide moodustamine</a>
-          </div>
-        </div>
-
-        <div class="module-group" data-module="moodul3">
-          <div class="module-row">
-            <button type="button" class="module-button" data-view-target="view-moodul3">3. Läbimurre</button>
-            <button type="button" class="module-toggle" aria-expanded="false">+</button>
-          </div>
-          <div class="subnav">
-            <a href="#labimurre-soojendus">3.1 Loovuse soojendus</a>
-            <a href="#labimurre-ideekaart">3.2 Ideekaart</a>
-            <a href="#labimurre-sorteerimine">3.3 Ideede sorteerimine</a>
-            <a href="#labimurre-valik">3.4 Fookusvalik</a>
-            <a href="#labimurre-visand">3.5 Lahenduse visand</a>
-            <a href="#labimurre-esitlus">3.6 Esitlus ja refleksioon</a>
-          </div>
-        </div>
-
-        <div class="module-group" data-module="moodul4">
-          <div class="module-row">
-            <button type="button" class="module-button" data-view-target="view-moodul4">4. Prototüüp</button>
-            <button type="button" class="module-toggle" aria-expanded="false">+</button>
-          </div>
-          <div class="subnav">
-            <a href="#prototuup-sissejuhatus">4.1 Sissejuhatus</a>
-            <a href="#prototuup-ideed">4.2 Prototüübi idee</a>
-            <a href="#prototuup-ehitus">4.3 Prototüübi ehitus</a>
-            <a href="#prototuup-test">4.4 Testimine</a>
-            <a href="#prototuup-parendus">4.5 Parendamine</a>
-            <a href="#prototuup-esitlus">4.6 Esitlus</a>
-          </div>
-        </div>
-        
-
-        <div class="module-group" data-module="moodul5">
-          <div class="module-row">
-            <button type="button" class="module-button" data-view-target="view-moodul5">5. Projekt ja ressursid</button>
-            <button type="button" class="module-toggle" aria-expanded="false">+</button>
-          </div>
-          <div class="subnav">
-            <a href="#projekt-sissejuhatus">5.1 Sissejuhatus</a>
-            <a href="#projekt-louend">5.2 Projektilõuend</a>
-            <a href="#projekt-eelarve">5.3 Minieelarve</a>
-            <a href="#projekt-tegutsemine">5.4 Tegutsemisplaan</a>
-            <a href="#projekt-jatkusuutlikkus">5.5 Jätkusuutlikkuse rada</a>
-            <a href="#projekt-kokkuvote">5.6 Kokkuvõte</a>
-          </div>
-        </div>
-
-        <div class="module-group" data-module="moodul6">
-          <div class="module-row">
-            <button type="button" class="module-button" data-view-target="view-moodul6">6. Särts ja peegeldus</button>
-            <button type="button" class="module-toggle" aria-expanded="false">+</button>
-          </div>
-          <div class="subnav">
-            <a href="#sarts-esitlus">6.1 Esitlus (Särts)</a>
-            <a href="#sarts-tagasiside">6.2 Tagasiside</a>
-            <a href="#sarts-refleksioon">6.3 Refleksioon</a>
-            <a href="#sarts-mojurada">6.4 Mõjurada</a>
-            <a href="#sarts-jargmine">6.5 Järgmised sammud</a>
-          </div>
-        </div>
+      <nav class="simple-nav">
+        <button type="button" class="module-button" data-view-target="view-moodul1">1. Süüde</button>
+        <button type="button" class="module-button" data-view-target="view-moodul2">2. Fookus</button>
+        <button type="button" class="module-button" data-view-target="view-moodul3">3. Läbimurre</button>
+        <button type="button" class="module-button" data-view-target="view-moodul4">4. Prototüüp</button>
+        <button type="button" class="module-button" data-view-target="view-moodul5">5. Projekt ja ressursid</button>
+        <button type="button" class="module-button" data-view-target="view-moodul6">6. Särts ja peegeldus</button>
       </nav>
+
+      <div class="nav-title">Kiirvalik</div>
+      <div class="quick-start">
+        <a href="#" class="btn" data-view-target="view-tools">Kõik töölehed</a>
+        <a href="#" class="btn btn-primary" data-view-target="view-mentor">Juhendmaterjal mentorile</a>
+        <a href="#" class="btn" data-view-target="view-filter">Innovatsiooni filter</a>
+      </div>
     </aside>
 
     <main>
+
+      <div id="view-start" class="view active-view">
+        <section class="hero">
+          <div class="eyebrow">Alusta siit</div>
+          <h2>LOOMELABOR</h2>
+          <p class="lead">Loomelabor aitab õppijal liikuda isiklikust tähendusest päris probleemi, loova lahenduse, prototüübi, projekti ja mõtestatud mõjuni. See on kultuuriinkubaatori mudeli koolile arusaadav rakenduskuju.</p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary" data-view-target="view-moodul1">Alustan 1. moodulist</a>
+            <a href="#" class="btn" data-view-target="view-tuum">Vaatan mudeli tuuma</a>
+            <a href="#" class="btn" data-view-target="view-tools">Vajan töölehti</a>
+            <a href="#" class="btn" data-view-target="view-mentor">Juhendmaterjal mentorile</a>
+          </div>
+          <div class="journey" aria-label="Loomelabori teekond">
+            <span class="journey-step">Mina</span><span class="journey-arrow">→</span>
+            <span class="journey-step">Probleem</span><span class="journey-arrow">→</span>
+            <span class="journey-step">Ideed</span><span class="journey-arrow">→</span>
+            <span class="journey-step">Prototüüp</span><span class="journey-arrow">→</span>
+            <span class="journey-step">Projekt</span><span class="journey-arrow">→</span>
+            <span class="journey-step">Mõju</span>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="section-title">Kuidas seda kasutada?</h2>
+          <div class="start-grid">
+            <div class="start-card">
+              <h3>1. Mõista rada</h3>
+              <p>Vaata esmalt, kuidas kuus moodulit viivad õppija tähendusest mõjuni.</p>
+            </div>
+            <div class="start-card">
+              <h3>2. Ava moodul</h3>
+              <p>Iga moodul algab lühikaardiga: eesmärk, väljund, juhendaja fookus ja ajavalikud.</p>
+            </div>
+            <div class="start-card">
+              <h3>3. Kasuta töölehti</h3>
+              <p>Töölehed on koondatud moodulite kaupa, et juhendaja ei peaks linkides ekslema.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="section-title">Kuus moodulit</h2>
+          <div class="module-card-grid">
+            <div class="module-card">
+              <h3>1. Süüde</h3>
+              <p>Õppija märkab oma tugevusi, väärtusi ja sisemist motivatsiooni.</p>
+              <a href="#" class="btn btn-primary" data-view-target="view-moodul1">Ava moodul</a>
+            </div>
+            <div class="module-card">
+              <h3>2. Fookus</h3>
+              <p>Isiklik tähendus seotakse päris kasutajaprobleemiga.</p>
+              <a href="#" class="btn btn-primary" data-view-target="view-moodul2">Ava moodul</a>
+            </div>
+            <div class="module-card">
+              <h3>3. Läbimurre</h3>
+              <p>Probleemist luuakse mitu lahendusvõimalust ja valitakse tugev suund.</p>
+              <a href="#" class="btn btn-primary" data-view-target="view-moodul3">Ava moodul</a>
+            </div>
+            <div class="module-card">
+              <h3>4. Prototüüp</h3>
+              <p>Idee muudetakse nähtavaks, testitavaks ja parendatavaks.</p>
+              <a href="#" class="btn btn-primary" data-view-target="view-moodul4">Ava moodul</a>
+            </div>
+            <div class="module-card">
+              <h3>5. Projekt ja ressursid</h3>
+              <p>Lahendusest saab realistlik tegevusplaan koos rollide ja ressurssidega.</p>
+              <a href="#" class="btn btn-primary" data-view-target="view-moodul5">Ava moodul</a>
+            </div>
+            <div class="module-card">
+              <h3>6. Särts ja peegeldus</h3>
+              <p>Õppija esitleb, saab tagasisidet ja mõtestab mõju ning järgmise sammu.</p>
+              <a href="#" class="btn btn-primary" data-view-target="view-moodul6">Ava moodul</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="section-title">Miks Loomelabor on selliseks disainitud?</h2>
+          <div class="design-grid">
+            <div class="design-card"><h3>Energiatundlik aeg</h3><p>Mooduleid saab teha lühiversiooni, töötoa või täisprotsessina.</p></div>
+            <div class="design-card"><h3>Agentsust toetav mentorlus</h3><p>Juhendaja hoiab protsessi, aga ei võta õppijalt vastutust üle.</p></div>
+            <div class="design-card"><h3>Sotsiaalne disain</h3><p>Meeskond, kuuluvus ja turvaline tagasiside toetavad püsivust.</p></div>
+            <div class="design-card"><h3>Barjäärivaba keel</h3><p>Keerulised mõisted tõlgitakse õppijale arusaadavaks tegevuseks.</p></div>
+            <div class="design-card"><h3>Modulaarne ülesehitus</h3><p>Mudelit saab kasutada tervikkursusena või üksikute moodulitena.</p></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="section-title">Kiire valik juhendajale</h2>
+          <div class="tools-compact">
+            <div class="tool-card">
+              <h4>Kõik töölehed ühest kohast</h4>
+              <p>Koondvaade moodulite töölehtedele.</p>
+              <a href="#" class="btn btn-primary" data-view-target="view-tools">Ava töölehed</a>
+            </div>
+            <div class="tool-card">
+              <h4>Innovatsiooni filter</h4>
+              <p>Kontroll, kas idee vastab päris vajadusele ja on testitav.</p>
+              <a href="#" class="btn btn-primary" data-view-target="view-filter">Ava filter</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
       <div id="view-tuum" class="view">
         <section class="hero">
           <div class="eyebrow">Alus</div>
@@ -637,12 +997,215 @@
           </div>
         </section>
       </div>
-      <div id="view-moodul1" class="view active-view">
+
+      <div id="view-filter" class="view">
+        <section class="hero">
+          <div class="eyebrow">Tööriist</div>
+          <h2>Innovatsiooni filter</h2>
+          <p class="lead">Kasuta seda enne idee valikut, prototüüpi või projektiplaani. Filter aitab vältida lihtsalt uue tegevuse tegemist ja suunab lahendust päris vajaduse, kasutaja ja mõju poole.</p>
+        </section>
+        <section class="card">
+          <h2 class="section-title">Viis kontrollküsimust</h2>
+          <table>
+            <thead><tr><th>Küsimus</th><th>Mida otsida?</th><th>Otsus</th></tr></thead>
+            <tbody>
+              <tr><td>Kas lahendus vastab päris vajadusele?</td><td>Kasutaja kogemus, mitte ainult meie arvamus.</td><td>Kui vajadus on ebaselge, mine tagasi Fookuse juurde.</td></tr>
+              <tr><td>Kas see muudab kellegi kogemust paremaks?</td><td>Selgelt sõnastatav muutus kasutaja jaoks.</td><td>Kui muutus ei ole nähtav, täpsusta ideed.</td></tr>
+              <tr><td>Kas see kasutab ressursse targalt?</td><td>Inimesed, ruumid, oskused, partnerid, aeg.</td><td>Kui ressursid on ebamäärased, tee väiksem versioon.</td></tr>
+              <tr><td>Kas seda saab väikese sammuna testida?</td><td>Lihtne prototüüp või katsetus.</td><td>Kui ei saa testida, muuda idee konkreetsemaks.</td></tr>
+              <tr><td>Kas õppija saab mõju mõtestada?</td><td>Seos õppimise, vastutuse ja järgmise sammuga.</td><td>Kui mõju jääb nähtamatuks, lisa refleksioon.</td></tr>
+            </tbody>
+          </table>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary" data-view-target="view-moodul3">Tagasi ideede juurde</a>
+            <a href="#" class="btn" data-view-target="view-moodul4">Liigu prototüübini</a>
+            <a href="#" class="btn" data-view-target="view-moodul5">Liigu projektiplaanini</a>
+          </div>
+        </section>
+      </div>
+
+      <div id="view-tools" class="view">
+        <section class="hero">
+          <div class="eyebrow">Töölehed</div>
+          <h2>Kõik töölehed moodulite kaupa</h2>
+          <p class="lead">Siin on koondvaade töölehtedele, et juhendaja saaks kiiresti otsustada, mida parasjagu vaja on. Nupud on praegu valmis linkide lisamiseks.</p>
+        </section>
+
+        <section class="card">
+          <h2 class="section-title">Töölehtede koondvaade</h2>
+          <div class="tools-compact">
+            <div class="tool-card"><h4>1. Süüde</h4><p>Tugevuste kaart, Väärtuskompass, Minu MIKS.</p><a href="#" class="btn btn-primary" data-view-target="view-moodul1">Ava moodul</a></div>
+            <div class="tool-card"><h4>2. Fookus</h4><p>Probleemikaart, 5× Miks, Persoona kaart, Mõjukaart.</p><a href="#" class="btn btn-primary" data-view-target="view-moodul2">Ava moodul</a></div>
+            <div class="tool-card"><h4>3. Läbimurre</h4><p>Ideekaart, Fookusvalik, Lahenduse visand.</p><a href="#" class="btn btn-primary" data-view-target="view-moodul3">Ava moodul</a></div>
+            <div class="tool-card"><h4>4. Prototüüp</h4><p>Prototüübikaart, Materjalikaart, Testimiskava, Tagasisidevorm, Iteratsioonileht.</p><a href="#" class="btn btn-primary" data-view-target="view-moodul4">Ava moodul</a></div>
+            <div class="tool-card"><h4>5. Projekt ja ressursid</h4><p>Projektilõuend, Minieelarve, Tegutsemisplaan, Jätkusuutlikkuse rada.</p><a href="#" class="btn btn-primary" data-view-target="view-moodul5">Ava moodul</a></div>
+            <div class="tool-card"><h4>6. Särts ja peegeldus</h4><p>Pitch’i mall, Tagasisidekaart, Refleksioonileht, Mõjuraja skeem.</p><a href="#" class="btn btn-primary" data-view-target="view-moodul6">Ava moodul</a></div>
+          </div>
+        </section>
+      </div>
+
+
+      <div id="view-mentor" class="view">
+        <section class="hero">
+          <div class="eyebrow">Juhendmaterjal mentorile</div>
+          <h2>Juhendmaterjal mentorile</h2>
+          <p class="lead">See osa on mõeldud mentorile ja juhendajale, kes vajab selget ülevaadet moodulite eesmärgist, läbiviimise voost, tööriistadest ja juhendaja fookusest. Õppija vaade jääb lihtsaks; juhendmaterjal mentorile avab protsessi sügavama juhendamisloogika.</p>
+          <div class="mentor-toolbar">
+            <a class="btn btn-primary" href="assets/pdf/loomelabor-juhendmaterjal-mentorile-a4.pdf" download>Laadi kogu juhendmaterjali PDF</a>
+            <a class="btn" href="#mentor-suude">1. Süüde</a>
+            <a class="btn" href="#mentor-fookus">2. Fookus</a>
+            <a class="btn" href="#mentor-labimurre">3. Läbimurre</a>
+            <a class="btn" href="#mentor-prototuup">4. Prototüüp</a>
+            <a class="btn" href="#mentor-projekt-ressursid">5. Projekt</a>
+            <a class="btn" href="#mentor-sarts-peegeldus">6. Särts</a>
+          </div>
+          <div class="mentor-hero-note"><strong>Kasutussoovitus:</strong> Ava mooduli ülevaade õppijatele, kuid hoia juhendmaterjal mentorile enda kõrval juhendamise, ajastamise, küsimuste ja töölehtede valimiseks. Kogu juhendmaterjal on allalaaditav ühest kohast ülal oleva PDF-nupu kaudu.</div>
+        </section>
+
+        <section class="card">
+          <h2 class="section-title">Kuidas juhendmaterjal mentorilei kasutada?</h2>
+          <div class="start-grid">
+            <div class="start-card"><h3>1. Enne tundi</h3><p>Vaata eesmärki, voogu ja tööriistu. Laadi alla mooduli A4 mentori PDF.</p></div>
+            <div class="start-card"><h3>2. Tunni ajal</h3><p>Hoia lahti ainult vajalik moodul. Kasuta mentori fookust ja etappide loogikat.</p></div>
+            <div class="start-card"><h3>3. Pärast moodulit</h3><p>Vaata, milline väljund valmis ja kuidas see viib järgmise moodulini.</p></div>
+          </div>
+        </section>
+
+        <section class="mentor-grid">
+
+          <article class="mentor-card" id="mentor-suude" style="border-top: 5px solid #8b5e3c;">
+            <span class="mentor-badge">Moodul 1</span>
+            <h3>Süüde</h3>
+            <p><strong>Eesmärk:</strong> Aidata õppijal märgata oma tugevusi, väärtusi ja sisemist motivatsiooni, et tekiks isiklik seos edasise loovprotsessiga.</p>
+            <p><strong>Mentori fookus:</strong> Loo hinnanguvaba algus, anna aega vaikseks mõtlemiseks ja ära kiirusta õpilasi kohe probleeme lahendama.</p>
+            <div class="mentor-sections">
+              <div class="mentor-mini"><strong>Voog</strong><ol><li>Avamine ja turvalise ruumi loomine</li>
+<li>Tugevuste kaardistamine</li>
+<li>Väärtuskompass</li>
+<li>Minu MIKS</li>
+<li>Jagamine ja üleminek Fookuse moodulisse</li></ol></div>
+              <div class="mentor-mini"><strong>Tööriistad</strong><ul><li>Tugevuste kaart</li>
+<li>Väärtuskompass</li>
+<li>Minu MIKS</li></ul></div>
+              <div class="mentor-mini"><strong>Kasutus</strong><p>Lühiversioon tunnis, töötoa versioon või täisversioon valikkursusel. Hoia struktuur selge ja kohanda ajamahtu grupi energiaga.</p></div>
+            </div>
+            <p class="mentor-note">Mooduli täpsem juhendmaterjal sisaldub lehe alguses allalaaditavas koond-PDFis.</p>
+          </article>
+          <article class="mentor-card" id="mentor-fookus" style="border-top: 5px solid #657b83;">
+            <span class="mentor-badge">Moodul 2</span>
+            <h3>Fookus</h3>
+            <p><strong>Eesmärk:</strong> Aidata õppijal liikuda isiklikust huvist kasutajakeskse probleemi mõistmise ja sõnastamiseni.</p>
+            <p><strong>Mentori fookus:</strong> Hoia gruppi probleemi mõistmise juures. Kui nad liiguvad liiga kiiresti lahenduste juurde, too nad tagasi küsimuse juurde: keda see puudutab ja miks?</p>
+            <div class="mentor-sections">
+              <div class="mentor-mini"><strong>Voog</strong><ol><li>Murede sein ja probleemide nähtavaks tegemine</li>
+<li>Probleemi valik ja täpphääletus</li>
+<li>Probleemikaart ja 5x Miks</li>
+<li>Persoona ja kasutajakaart</li>
+<li>Mõjukaart ja tiimide moodustamine</li></ol></div>
+              <div class="mentor-mini"><strong>Tööriistad</strong><ul><li>Probleemikaart</li>
+<li>5x Miks</li>
+<li>Persoona ja kasutajakaart</li>
+<li>Mõjukaart</li></ul></div>
+              <div class="mentor-mini"><strong>Kasutus</strong><p>Lühiversioon tunnis, töötoa versioon või täisversioon valikkursusel. Hoia struktuur selge ja kohanda ajamahtu grupi energiaga.</p></div>
+            </div>
+            <p class="mentor-note">Mooduli täpsem juhendmaterjal sisaldub lehe alguses allalaaditavas koond-PDFis.</p>
+          </article>
+          <article class="mentor-card" id="mentor-labimurre" style="border-top: 5px solid #9a6b32;">
+            <span class="mentor-badge">Moodul 3</span>
+            <h3>Läbimurre</h3>
+            <p><strong>Eesmärk:</strong> Aidata tiimil liikuda probleemi mõistmiselt loovate ideede ja esmase lahendussuuna valikuni.</p>
+            <p><strong>Mentori fookus:</strong> Hoia ajurünnakus kriitika pausil. Erista ideede loomise ja hindamise faas, et loovus ei kitseneks liiga vara.</p>
+            <div class="mentor-sections">
+              <div class="mentor-mini"><strong>Voog</strong><ol><li>Loovuse soojendus</li>
+<li>Ideekaart</li>
+<li>Ideede sorteerimine</li>
+<li>Fookusvalik</li>
+<li>Lahenduse visand</li>
+<li>Esitlus ja refleksioon</li></ol></div>
+              <div class="mentor-mini"><strong>Tööriistad</strong><ul><li>Ideekaart</li>
+<li>Fookusvalik</li>
+<li>Lahenduse visand</li>
+<li>Refleksioon</li></ul></div>
+              <div class="mentor-mini"><strong>Kasutus</strong><p>Lühiversioon tunnis, töötoa versioon või täisversioon valikkursusel. Hoia struktuur selge ja kohanda ajamahtu grupi energiaga.</p></div>
+            </div>
+            <p class="mentor-note">Mooduli täpsem juhendmaterjal sisaldub lehe alguses allalaaditavas koond-PDFis.</p>
+          </article>
+          <article class="mentor-card" id="mentor-prototuup" style="border-top: 5px solid #7f6f9f;">
+            <span class="mentor-badge">Moodul 4</span>
+            <h3>Prototüüp</h3>
+            <p><strong>Eesmärk:</strong> Muuta idee nähtavaks ja testitavaks esimeseks versiooniks, mille põhjal saab õppida ja parandada.</p>
+            <p><strong>Mentori fookus:</strong> Rõhuta, et prototüüp ei ole valmis lahendus. Suuna tiime tegema kiire, lihtne ja testitav versioon.</p>
+            <div class="mentor-sections">
+              <div class="mentor-mini"><strong>Voog</strong><ol><li>Prototüübi mõiste ja roll</li>
+<li>Idee lihtsustamine testitavaks kujuks</li>
+<li>Prototüübi ehitus</li>
+<li>Testimine ja tagasiside</li>
+<li>Parendamine ja refleksioon</li></ol></div>
+              <div class="mentor-mini"><strong>Tööriistad</strong><ul><li>Prototüübikaart</li>
+<li>Materjalikaart</li>
+<li>Testimiskava</li>
+<li>Tagasisidevorm</li>
+<li>Iteratsioonileht</li></ul></div>
+              <div class="mentor-mini"><strong>Kasutus</strong><p>Lühiversioon tunnis, töötoa versioon või täisversioon valikkursusel. Hoia struktuur selge ja kohanda ajamahtu grupi energiaga.</p></div>
+            </div>
+            <p class="mentor-note">Mooduli täpsem juhendmaterjal sisaldub lehe alguses allalaaditavas koond-PDFis.</p>
+          </article>
+          <article class="mentor-card" id="mentor-projekt-ressursid" style="border-top: 5px solid #58765f;">
+            <span class="mentor-badge">Moodul 5</span>
+            <h3>Projekt ja ressursid</h3>
+            <p><strong>Eesmärk:</strong> Aidata tiimil muuta prototüüp realistlikuks tegevusplaaniks, kus on rollid, ressursid, ajakava ja jätkusuutlikkuse vaade.</p>
+            <p><strong>Mentori fookus:</strong> Küsi igas etapis, mida saab teha olemasolevate inimeste, ruumide, oskuste ja koostöö abil. Ressurss ei tähenda ainult raha.</p>
+            <div class="mentor-sections">
+              <div class="mentor-mini"><strong>Voog</strong><ol><li>Sissejuhatus vastutuse ja teostatavuse juurde</li>
+<li>Projektilõuend</li>
+<li>Minieelarve</li>
+<li>Tegutsemisplaan</li>
+<li>Jätkusuutlikkuse rada</li>
+<li>Kokkuvõte ja jagamine</li></ol></div>
+              <div class="mentor-mini"><strong>Tööriistad</strong><ul><li>Projektilõuend</li>
+<li>Minieelarve</li>
+<li>Tegutsemisplaan</li>
+<li>Jätkusuutlikkuse rada</li></ul></div>
+              <div class="mentor-mini"><strong>Kasutus</strong><p>Lühiversioon tunnis, töötoa versioon või täisversioon valikkursusel. Hoia struktuur selge ja kohanda ajamahtu grupi energiaga.</p></div>
+            </div>
+            <p class="mentor-note">Mooduli täpsem juhendmaterjal sisaldub lehe alguses allalaaditavas koond-PDFis.</p>
+          </article>
+          <article class="mentor-card" id="mentor-sarts-peegeldus" style="border-top: 5px solid #a05a6b;">
+            <span class="mentor-badge">Moodul 6</span>
+            <h3>Särts ja peegeldus</h3>
+            <p><strong>Eesmärk:</strong> Luua tähenduslik lõpetus: esitlus, toetav tagasiside, õppimise mõtestamine, mõju sõnastamine ja järgmised sammud.</p>
+            <p><strong>Mentori fookus:</strong> Hoia nähtaval kogu teekond, mitte ainult lõpptulemus. Tunnusta pingutust, õppimist ja edasiarendamise võimalust.</p>
+            <div class="mentor-sections">
+              <div class="mentor-mini"><strong>Voog</strong><ol><li>Pitch, demo või plakat</li>
+<li>Tagasisidekaart</li>
+<li>Isiklik refleksioon</li>
+<li>Mõjuraja skeem</li>
+<li>Järgmised sammud ja tähistamine</li></ol></div>
+              <div class="mentor-mini"><strong>Tööriistad</strong><ul><li>Pitchi mall</li>
+<li>Tagasisidekaart</li>
+<li>Refleksioonileht</li>
+<li>Mõjuraja skeem</li></ul></div>
+              <div class="mentor-mini"><strong>Kasutus</strong><p>Lühiversioon tunnis, töötoa versioon või täisversioon valikkursusel. Hoia struktuur selge ja kohanda ajamahtu grupi energiaga.</p></div>
+            </div>
+            <p class="mentor-note">Mooduli täpsem juhendmaterjal sisaldub lehe alguses allalaaditavas koond-PDFis.</p>
+          </article>
+        </section>
+      </div>
+
+      <div id="view-moodul1" class="view">
         <section class="hero">
           <div class="eyebrow">Moodul 1</div>
           <h2>SÜÜDE</h2>
           <p class="lead">Selle mooduli eesmärk on aidata õpilasel avastada oma tugevused, väärtused ja sisemine motivatsioon, et tekiks isiklik seos tulevaste probleemide ja teemadega. Süüde loob aluse järgmisele etapile, kus valitakse probleem ja meeskond.</p>
         </section>
+        <section class="card module-snapshot">
+          <h2 class="section-title">Mooduli kiirkaart</h2>
+          <div class="summary-grid"><div class="summary-card"><h3>Eesmärk</h3><p>Õppija märkab oma tugevusi, väärtusi ja sisemist motivatsiooni.</p></div><div class="summary-card"><h3>Väljund</h3><p>Isiklik teemakaart, tugevuste kaart, väärtusfookus ja esialgne huvisuund.</p></div><div class="summary-card"><h3>Juhendaja fookus</h3><p>Loo turvaline algus ja ära kiirusta probleemide juurde.</p></div><div class="summary-card"><h3>Järgmine samm</h3><p>Isiklik tähendus loob aluse probleemi valimiseks.</p></div></div>
+          <div class="progress-strip"><span class=current>Süüde</span><span class=>Fookus</span><span class=>Läbimurre</span><span class=>Prototüüp</span><span class=>Projekt</span><span class=>Mõju</span></div>
+          <div class="label">Vali ajaraam</div>
+          <div class="mode-grid"><div class="mode-card"><h3>Lühiversioon</h3><p><strong>45–60 min</strong><br>Tugevuste kaart ja lühirefleksioon.</p></div><div class="mode-card"><h3>Töötoa versioon</h3><p><strong>90–120 min</strong><br>Tugevused + väärtused + paarijagamine.</p></div><div class="mode-card"><h3>Täisversioon</h3><p><strong>4 h 25 min – 4 h 45 min</strong><br>Kogu moodul koos Minu MIKS ja refleksiooniga.</p></div></div>
+        </section>
+
 
         <section>
           <div class="principles-box">
@@ -794,6 +1357,14 @@
           <h2>FOOKUS</h2>
           <p class="lead">Mooduli eesmärk on aidata õpilasel märgata, sõnastada ja mõista kasutajakeskset probleemi, mis teda isiklikult kõnetab ja millele ta soovib hiljem lahendust luua. Fookus on disainmõtlemise define-etapp, kus probleem muutub konkreetseks ja kasutaja nähtavaks.</p>
         </section>
+        <section class="card module-snapshot">
+          <h2 class="section-title">Mooduli kiirkaart</h2>
+          <div class="summary-grid"><div class="summary-card"><h3>Eesmärk</h3><p>Õppija sõnastab kasutajakeskse probleemi.</p></div><div class="summary-card"><h3>Väljund</h3><p>Probleemikaart, kasutajaprofiil, mõjukaart ja tiimi kokkulepe.</p></div><div class="summary-card"><h3>Juhendaja fookus</h3><p>Hoia gruppi probleemi mõistmise juures, enne kui nad lahenduste juurde liiguvad.</p></div><div class="summary-card"><h3>Järgmine samm</h3><p>Selge probleem loob aluse tähenduslikule ideeloomele.</p></div></div>
+          <div class="progress-strip"><span class=>Süüde</span><span class=current>Fookus</span><span class=>Läbimurre</span><span class=>Prototüüp</span><span class=>Projekt</span><span class=>Mõju</span></div>
+          <div class="label">Vali ajaraam</div>
+          <div class="mode-grid"><div class="mode-card"><h3>Lühiversioon</h3><p><strong>45–60 min</strong><br>Murede sein ja üks probleemikaart.</p></div><div class="mode-card"><h3>Töötoa versioon</h3><p><strong>90–120 min</strong><br>Probleemikaart + 5× Miks + esmane persoona.</p></div><div class="mode-card"><h3>Täisversioon</h3><p><strong>5–6 h</strong><br>Kogu Fookuse moodul koos mõjukaardi ja tiimidega.</p></div></div>
+        </section>
+
 
         <section>
           <div class="teacher-note"><strong>Õpetajale:</strong> kui grupp liigub liiga kiiresti lahenduste juurde, aeglusta protsessi ja too nad tagasi küsimuse juurde: miks see probleem on siiani alles ning kelle jaoks see päriselt oluline on?</div>
@@ -1056,6 +1627,14 @@
           <h2>LÄBIMURRE</h2>
           <p class="lead">Mooduli eesmärk on aidata õppijal liikuda probleemi mõistmiselt loovate ideede ja esmase lahendussuuna leidmiseni. Läbimurre on disainmõtlemise ideatsiooni etapp, kus fookus on kvantiteedil enne kvaliteeti ning kujutlusvõime, empaatia ja süsteemne mõtlemine ühendatakse lahenduse leidmiseks.</p>
         </section>
+        <section class="card module-snapshot">
+          <h2 class="section-title">Mooduli kiirkaart</h2>
+          <div class="summary-grid"><div class="summary-card"><h3>Eesmärk</h3><p>Õppija loob lahendusvõimalusi ja valib edasiarendamiseks tugeva suuna.</p></div><div class="summary-card"><h3>Väljund</h3><p>Ideekaart, valitud lahendussuund ja lahenduse esmane visand.</p></div><div class="summary-card"><h3>Juhendaja fookus</h3><p>Eralda ideede loomine ja hindamine. Ära lase kriitikal tulla liiga vara.</p></div><div class="summary-card"><h3>Järgmine samm</h3><p>Valitud idee liigub prototüüpimisele.</p></div></div>
+          <div class="progress-strip"><span class=>Süüde</span><span class=>Fookus</span><span class=current>Läbimurre</span><span class=>Prototüüp</span><span class=>Projekt</span><span class=>Mõju</span></div>
+          <div class="label">Vali ajaraam</div>
+          <div class="mode-grid"><div class="mode-card"><h3>Lühiversioon</h3><p><strong>45–60 min</strong><br>Loovuse soojendus + ideekaart + kiire valik.</p></div><div class="mode-card"><h3>Töötoa versioon</h3><p><strong>90–120 min</strong><br>Täielik ideatsioon koos fookusvalikuga.</p></div><div class="mode-card"><h3>Täisversioon</h3><p><strong>Pool päeva</strong><br>Ideatsioon, visand, esmane esitlus ja refleksioon.</p></div></div>
+        </section>
+
 
         <section>
           <div class="teacher-note"><strong>Õpetajale:</strong> selles etapis ei otsita veel täiuslikku lahendust. Hoia ajurünnakus kriitika pausil ja rõhuta, et esimesed toored või ebatavalised ideed võivad viia kõige tugevama lahenduseni.</div>
@@ -1483,6 +2062,14 @@
           <h2>PROTOTÜÜP</h2>
           <p class="lead">Mooduli eesmärk on muuta valitud idee nähtavaks ja testitavaks lahenduseks. Õpilased loovad esimese lihtsustatud prototüübi, katsetavad seda ja koguvad tagasisidet.</p>
         </section>
+        <section class="card module-snapshot">
+          <h2 class="section-title">Mooduli kiirkaart</h2>
+          <div class="summary-grid"><div class="summary-card"><h3>Eesmärk</h3><p>Õppija muudab idee nähtavaks ja testitavaks.</p></div><div class="summary-card"><h3>Väljund</h3><p>Testitav prototüüp, tagasiside ja parendatud versioon.</p></div><div class="summary-card"><h3>Juhendaja fookus</h3><p>Hoia prototüüp kiire, odav ja testitav.</p></div><div class="summary-card"><h3>Järgmine samm</h3><p>Tagasiside põhjal saab liikuda elluviimise plaani juurde.</p></div></div>
+          <div class="progress-strip"><span class=>Süüde</span><span class=>Fookus</span><span class=>Läbimurre</span><span class=current>Prototüüp</span><span class=>Projekt</span><span class=>Mõju</span></div>
+          <div class="label">Vali ajaraam</div>
+          <div class="mode-grid"><div class="mode-card"><h3>Lühiversioon</h3><p><strong>45–60 min</strong><br>Prototüübi idee ja kiire paberprototüüp.</p></div><div class="mode-card"><h3>Töötoa versioon</h3><p><strong>90–120 min</strong><br>Prototüüp + testimine teise tiimiga.</p></div><div class="mode-card"><h3>Täisversioon</h3><p><strong>4–5 h</strong><br>Kogu prototüüpimise tsükkel koos parendusega.</p></div></div>
+        </section>
+
 
         <section>
           <div class="teacher-note"><strong>Õpetajale:</strong> rõhuta algusest peale, et prototüüp peab olema kiire, odav ja testitav. Kui tiim jääb kinni viimistlemisse, küsi: mida on vaja näha, et saaksime juba täna midagi päriselt proovida?</div>
@@ -1750,6 +2337,14 @@
           <h2>PROJEKT JA RESSURSID</h2>
           <p class="lead">Mooduli eesmärk on aidata õpilastel planeerida oma idee elluviimist, hinnata vajalikke ressursse, jagada vastutused ja mõelda läbi, kuidas projekt võiks päriselt edasi elada. Fookus on praktilisel kavandamisel ja realistlikel sammudel.</p>
         </section>
+        <section class="card module-snapshot">
+          <h2 class="section-title">Mooduli kiirkaart</h2>
+          <div class="summary-grid"><div class="summary-card"><h3>Eesmärk</h3><p>Õppija muudab lahenduse realistlikuks tegevusplaaniks.</p></div><div class="summary-card"><h3>Väljund</h3><p>Projektilõuend, minieelarve, tegutsemisplaan ja jätkusuutlikkuse rada.</p></div><div class="summary-card"><h3>Juhendaja fookus</h3><p>Aita näha ressursse laiemalt kui raha.</p></div><div class="summary-card"><h3>Järgmine samm</h3><p>Plaan ja teekond valmistavad ette esitlust ja mõju mõtestamist.</p></div></div>
+          <div class="progress-strip"><span class=>Süüde</span><span class=>Fookus</span><span class=>Läbimurre</span><span class=>Prototüüp</span><span class=>Projekt</span><span class=>Mõju</span></div>
+          <div class="label">Vali ajaraam</div>
+          <div class="mode-grid"><div class="mode-card"><h3>Lühiversioon</h3><p><strong>45–60 min</strong><br>Projektilõuend ja järgmine samm.</p></div><div class="mode-card"><h3>Töötoa versioon</h3><p><strong>90–120 min</strong><br>Projektilõuend + ressursid + rollid.</p></div><div class="mode-card"><h3>Täisversioon</h3><p><strong>2 h 45 min – 3 h 10 min</strong><br>Kogu planeerimise moodul.</p></div></div>
+        </section>
+
 
         <section>
           <div class="teacher-note"><strong>Õpetajale:</strong> hea projekt ei tähenda suurt eelarvet. Küsi igas etapis, mida saab teha olemasolevate inimeste, ruumide, oskuste ja koostöö abil, enne kui hakatakse otsima lisaraha või uusi vahendeid.</div>
@@ -1990,6 +2585,14 @@
           <h2>SÄRTS JA PEEGELDUS</h2>
           <p class="lead">Mooduli eesmärk on luua tähenduslik lõpetusprotsess, kus noored saavad esitleda oma tööd, saada toetavat tagasisidet ning mõtestada oma õppimist, mõju ja järgmisi samme. Fookus on mitte ainult tulemusel, vaid ka loomisprotsessil, omanikutundel ja sellel, mis projektist edasi elab.</p>
         </section>
+        <section class="card module-snapshot">
+          <h2 class="section-title">Mooduli kiirkaart</h2>
+          <div class="summary-grid"><div class="summary-card"><h3>Eesmärk</h3><p>Õppija esitleb, saab tagasisidet ja mõtestab õppimist ning mõju.</p></div><div class="summary-card"><h3>Väljund</h3><p>Pitch, tagasiside, refleksioon, mõjurada ja järgmise sammu plaan.</p></div><div class="summary-card"><h3>Juhendaja fookus</h3><p>Hoia nähtaval kogu teekond, mitte ainult lõpptulemus.</p></div><div class="summary-card"><h3>Järgmine samm</h3><p>Kogemus saab aluseks uuele tegutsemisele.</p></div></div>
+          <div class="progress-strip"><span class=>Süüde</span><span class=>Fookus</span><span class=>Läbimurre</span><span class=>Prototüüp</span><span class=>Projekt</span><span class=current>Mõju</span></div>
+          <div class="label">Vali ajaraam</div>
+          <div class="mode-grid"><div class="mode-card"><h3>Lühiversioon</h3><p><strong>45–60 min</strong><br>Lühiesitlus + refleksioon.</p></div><div class="mode-card"><h3>Töötoa versioon</h3><p><strong>90–120 min</strong><br>Pitch + tagasiside + mõjurada.</p></div><div class="mode-card"><h3>Täisversioon</h3><p><strong>2–3 h</strong><br>Kogu lõpetav moodul koos tähistamisega.</p></div></div>
+        </section>
+
 
         <section>
           <div class="teacher-note"><strong>Õpetajale:</strong> lõpuesitlus ei ole ainult tulemuse näitamine. Hoia nähtaval kogu teekond: kust alustati, mida muudeti, mida õpiti ja mis võiks sellest projektist edasi elada.</div>
@@ -2213,24 +2816,15 @@
 
   <script>
     const views = Array.from(document.querySelectorAll('.view'));
-    const subnavLinks = Array.from(document.querySelectorAll('.subnav a'));
     const moduleButtons = Array.from(document.querySelectorAll('.module-button'));
-    const moduleToggles = Array.from(document.querySelectorAll('.module-toggle'));
-    const stepLinks = Array.from(document.querySelectorAll('.step-link'));
-    const backLinks = Array.from(document.querySelectorAll('.back-link'));
 
     function openView(targetId) {
       if (!targetId) return;
-
-      const targetView = views.find((view) => view.id === targetId);
+      const targetView = document.getElementById(targetId);
       if (!targetView) return;
 
       views.forEach((view) => {
         view.classList.toggle('active-view', view.id === targetId);
-      });
-
-      subnavLinks.forEach((link) => {
-        link.classList.toggle('active-link', link.dataset.viewTarget === targetId);
       });
 
       moduleButtons.forEach((button) => {
@@ -2240,51 +2834,16 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    subnavLinks.forEach((link) => {
-      const href = link.getAttribute('href') || '';
-      link.dataset.viewTarget = href.startsWith('#') ? `view-${href.slice(1)}` : '';
-      link.addEventListener('click', (event) => {
-        event.preventDefault();
-        openView(link.dataset.viewTarget);
-      });
-    });
-
-    moduleButtons.forEach((button) => {
-      const targetId = button.dataset.viewTarget;
+    document.addEventListener('click', (event) => {
+      const trigger = event.target.closest('[data-view-target]');
+      if (!trigger) return;
+      const targetId = trigger.dataset.viewTarget;
       if (!targetId) return;
-      button.addEventListener('click', (event) => {
-        event.preventDefault();
-        openView(targetId);
-      });
+      event.preventDefault();
+      openView(targetId);
     });
 
-    stepLinks.forEach((link) => {
-      link.addEventListener('click', (event) => {
-        event.preventDefault();
-        openView(link.dataset.viewTarget);
-      });
-    });
-
-    backLinks.forEach((link) => {
-      link.addEventListener('click', (event) => {
-        event.preventDefault();
-        openView(link.dataset.viewTarget);
-      });
-    });
-
-    moduleToggles.forEach((toggle) => {
-      toggle.addEventListener('click', (event) => {
-        event.preventDefault();
-        const group = toggle.closest('.module-group');
-        if (!group) return;
-        const willOpen = !group.classList.contains('open');
-        group.classList.toggle('open', willOpen);
-        toggle.setAttribute('aria-expanded', String(willOpen));
-        toggle.textContent = willOpen ? '−' : '+';
-      });
-    });
-
-    openView('view-moodul1');
+    openView('view-start');
   </script>
 </body>
 </html>
